@@ -1,0 +1,7 @@
+{
+  "name": "web-event-studio",
+  "title": "Web Event Studio",
+  "kind": "web",
+  "index": 122,
+  "description": "A functional browser based web event studio project with interactive inputs and visible calculated results."
+}
